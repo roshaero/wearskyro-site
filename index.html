@@ -1,107 +1,226 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SKYRO | Considered kidswear</title>
-<meta name="description" content="SKYRO considered kidswear, ages 4 to 12. Refined two-piece sets in a muted, earthy palette. Launching soon in India.">
-<meta property="og:title" content="SKYRO"><meta property="og:description" content="Printed kidswear in a quiet, earthy palette, in lightweight premium polyester. Ages 4 to 12."><meta property="og:image" content="model_SND.jpg">
-<link rel="icon" href="icon.png">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKYRO | Play wear for kids, ages 4 to 12</title>
+<meta name="description" content="SKYRO kids play wear from India. Original-print tees with matching shorts that have a built-in brief. Shop boys and girls, ages 4 to 12.">
+<meta property="og:title" content="SKYRO | Play wear for kids"><meta property="og:description" content="Original prints. Matching shorts with a built-in brief. Boys and girls, ages 4 to 12."><meta property="og:image" content="assets/og.png">
+<link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F6F2EA;--ink:#1F1D1A;--mut:#6B655C;--line:#DDD5C7;--stone:#EAE3D6;--navy:#1E2638;--cam:#A8825A}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:'Jost',system-ui,sans-serif;font-weight:400;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}a:hover{opacity:.7}button{font-family:inherit;cursor:pointer}img{max-width:100%;display:block}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;letter-spacing:.2px}
-.eyebrow{font-size:12px;letter-spacing:.28em;color:var(--cam);font-weight:500}
-.bar{background:var(--navy);color:#EDE6D8;text-align:center;font-size:12px;letter-spacing:.14em;padding:10px 16px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:20px 48px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(246,242,234,.94);backdrop-filter:blur(8px);z-index:20}
-.logo{font-family:'Jost',sans-serif;font-weight:500;font-size:26px;letter-spacing:.42em;padding-left:.42em}
-nav .links{display:flex;gap:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-.enq{border:1px solid var(--ink);background:transparent;padding:11px 22px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
-.enq:hover{background:var(--ink);color:var(--bg)}
-.hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:640px;background:var(--stone)}
-.hero .t{display:flex;flex-direction:column;justify-content:center;padding:72px 64px;gap:22px}
-.hero h1{font-size:68px;line-height:1.03}
-.hero p{margin:0;max-width:440px;font-size:17px;line-height:1.7;color:var(--mut);font-weight:300}
-.hero .img{overflow:hidden}.hero .img img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:16px 34px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;width:max-content}
-.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
-.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 44px;padding:22px 48px;border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.2em;color:var(--mut);text-transform:uppercase}
-section{padding:88px 48px}
-.head{max-width:640px;margin-bottom:44px}.head h2{font-size:46px;margin:12px 0 14px}.head p{margin:0;color:var(--mut);font-size:17px;line-height:1.7;font-weight:300}
-.palette{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}.sw i{display:block;aspect-ratio:1;border:1px solid rgba(0,0,0,.06)}.sw span{display:block;margin-top:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;border-top:1px solid var(--line);padding-top:30px;margin-top:56px}.cat p{margin:10px 0 0;color:var(--mut);line-height:1.7;font-weight:300}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
-.filters button{background:transparent;border:1px solid var(--line);padding:11px 20px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
-.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:36px 28px}
-.card .ph{background:var(--stone);aspect-ratio:3/4;overflow:hidden}.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover .ph img{transform:scale(1.03)}
-.card .m{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;gap:10px}
-.card h3{font-size:25px}.card .p{font-size:15px;letter-spacing:.04em}
-.card .s{font-size:13px;color:var(--mut);letter-spacing:.06em;margin-top:4px}.card .b{font-size:14px;color:var(--mut);line-height:1.6;margin:10px 0 0;font-weight:300}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;border:1px solid rgba(0,0,0,.12);vertical-align:-1px}
-.sz{display:flex;gap:8px;margin:14px 0}.sz button{min-width:50px;height:42px;background:transparent;border:1px solid var(--line);font-size:13px;letter-spacing:.08em}.sz button.on{border-color:var(--ink);background:var(--ink);color:var(--bg)}
-.add{width:100%;height:46px;background:transparent;border:1px solid var(--ink);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}.add:hover{background:var(--ink);color:var(--bg)}
-.note{font-size:13px;color:var(--mut);margin-top:28px;font-weight:300}
-.craft{background:var(--navy);color:#EDE6D8}.craft .head p{color:#B9B2A4}.craft .eyebrow{color:#C9A878}
-.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}.cg div{border-top:1px solid #4A5266;padding-top:20px}.cg h3{font-size:25px;margin-bottom:10px}.cg p{margin:0;color:#B9B2A4;line-height:1.7;font-size:15px;font-weight:300}
-table{border-collapse:collapse;width:100%;max-width:760px}th,td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);font-size:15px}th{font-size:12px;letter-spacing:.18em;color:var(--mut);font-weight:500;text-transform:uppercase}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}.rt p{line-height:1.7;color:var(--mut);margin:0 0 16px;font-weight:300}.rt b{color:var(--ink);font-weight:500}
-footer{padding:48px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--mut);letter-spacing:.06em}
-#cart{position:fixed;inset:0;z-index:50;background:rgba(20,18,16,.5);justify-content:flex-end}
-#cart .pn{width:100%;max-width:440px;height:100%;background:var(--bg);display:flex;flex-direction:column}
-#cart header{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}#cart header h3{font-size:28px}
-#lines{flex:1;overflow-y:auto;padding:18px 26px;display:flex;flex-direction:column;gap:16px}
-.ln{display:flex;gap:14px;align-items:center}.ln img{width:68px;height:90px;object-fit:cover;background:var(--stone)}
-.ln .q{display:flex;align-items:center;gap:6px;margin-top:6px}.ln .q button{width:34px;height:34px;border:1px solid var(--line);background:transparent;font-size:16px}
-#cart footer{display:flex;flex-direction:column;gap:12px;padding:20px 26px;border-top:1px solid var(--line);align-items:stretch}
-#cart .a{text-align:center;padding:15px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;display:block}
-@media(max-width:860px){nav{padding:16px 20px}nav .links{display:none}section{padding:60px 20px}.hero{grid-template-columns:1fr}.hero .t{padding:44px 20px}.hero h1{font-size:44px}.hero .img{height:440px}.palette{grid-template-columns:repeat(4,1fr)}.cats,.cg,.two{grid-template-columns:1fr}.head h2{font-size:36px}footer{padding:32px 20px}.facts{padding:18px 20px}}
+:root{--ink:#151C2E;--bg:#FFFCF7;--coral:#F46160;--teal:#13A89C;--amber:#F1A93B;--indigo:#3B4CC9;--mut:#5E6780;--line:#ECE6DA;--t-coral:#FFE3DE;--t-teal:#D6F4EF;--t-amber:#FFF0CC;--t-indigo:#E2E6FF;--r:28px;--sh:0 24px 60px -30px rgba(21,28,46,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:Sora,Manrope,system-ui,sans-serif;margin:0;line-height:1.06;letter-spacing:-.025em}
+a{color:inherit;text-decoration:none}img,video{max-width:100%;display:block}button{font-family:inherit;color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+.eyebrow{font:800 12px/1 Manrope,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:15px 28px;font:800 15px Manrope,system-ui,sans-serif;cursor:pointer;transition:.2s;background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}.btn.coral{background:var(--coral)}.btn.indigo{background:var(--indigo)}.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.wa{background:#1FAF5A}
+/* top */
+.bar{background:linear-gradient(90deg,var(--coral),var(--amber),var(--teal),var(--indigo));color:#fff;font:700 13.5px Manrope,system-ui,sans-serif;text-align:center;padding:9px 16px}
+header{position:sticky;top:0;z-index:30;background:rgba(255,252,247,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:26px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;font:800 23px Sora,system-ui,sans-serif;letter-spacing:.2em}.brand img{height:40px}
+.links{display:flex;gap:6px;font-weight:700;font-size:15px}.links a{padding:9px 15px;border-radius:999px}.links a:hover{background:var(--t-amber)}
+.links a.b:hover{background:var(--t-indigo)}.links a.g:hover{background:var(--t-coral)}
+.sp{flex:1}
+.search{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 16px;width:230px}.search input{border:0;outline:0;font:600 14.5px Manrope,system-ui,sans-serif;width:100%;background:transparent}
+.bag{position:relative;border:0;background:var(--ink);color:#fff;border-radius:999px;padding:12px 20px;font:800 14.5px Manrope,system-ui,sans-serif;cursor:pointer}
+.bag b{background:var(--coral);border-radius:999px;padding:1px 8px;margin-left:6px}
+@media(max-width:980px){.links,.search{display:none}}
+.mnav{display:none;gap:8px;overflow-x:auto;padding:10px 20px;border-top:1px solid var(--line)}.mnav a{flex:0 0 auto;font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+@media(max-width:980px){.mnav{display:flex}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 70px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 420px at 8% 0%,var(--t-coral),transparent 70%),radial-gradient(620px 460px at 100% 20%,var(--t-indigo),transparent 70%),radial-gradient(700px 400px at 55% 110%,var(--t-amber),transparent 70%)}
+.hg{position:relative;display:grid;grid-template-columns:1.02fr 1fr;gap:54px;align-items:center}
+@media(max-width:980px){.hg{grid-template-columns:1fr;gap:34px}}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:999px;padding:8px 16px;font:800 13px Manrope,system-ui,sans-serif;box-shadow:var(--sh);margin-bottom:22px}.dot{width:9px;height:9px;border-radius:50%;background:var(--teal)}
+h1{font-size:clamp(42px,6vw,84px);font-weight:800}
+h1 .c1{color:var(--coral)}h1 .c2{color:var(--teal)}h1 .c3{color:var(--indigo)}
+.hero p.l{font-size:19px;color:var(--mut);max-width:520px;margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;font:700 14px Manrope,system-ui,sans-serif;color:var(--mut)}.trust b{display:block;font:800 26px Sora,system-ui,sans-serif;color:var(--ink)}
+.vid{position:relative}.vid video{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:40px;box-shadow:var(--sh);position:relative;z-index:1}
+.vid:before{content:"";position:absolute;inset:-18px -18px 26px 26px;border-radius:48px;background:var(--amber);transform:rotate(3deg)}
+.vid:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--teal);left:-34px;bottom:-30px;z-index:0}
+.tag{position:absolute;z-index:2;background:#fff;border-radius:18px;padding:12px 16px;font:800 13.5px Manrope,system-ui,sans-serif;box-shadow:var(--sh)}.tag small{display:block;font-weight:600;color:var(--mut)}
+.tag.a{left:-18px;top:26px}.tag.b{right:-12px;bottom:34px}
+@media(max-width:600px){.tag.a{left:8px}.tag.b{right:8px}}
+/* marquee */
+.mq{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0;font:800 17px Sora,system-ui,sans-serif;letter-spacing:.04em}
+.mq div{display:inline-block;animation:mq 34s linear infinite}.mq span{margin:0 22px}.mq i{font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 0}
+h2{font-size:clamp(30px,4vw,52px);font-weight:800}.lead{color:var(--mut);font-size:18px;max-width:620px;margin:16px 0 0}
+/* categories */
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}@media(max-width:820px){.cats{grid-template-columns:1fr}}
+.cat{position:relative;border-radius:40px;padding:42px;min-height:420px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:.3s}
+.cat:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.cat.b{background:linear-gradient(140deg,#3B4CC9,#13A89C);color:#fff}.cat.g{background:linear-gradient(140deg,#F46160,#F1A93B);color:#fff}
+.cat h3{font-size:clamp(44px,6vw,76px)}.cat p{margin:8px 0 0;font-weight:600;opacity:.92;max-width:260px}
+.cat .im{position:absolute;right:-10px;bottom:-14px;display:flex;align-items:flex-end}.cat .im img{width:min(30vw,250px);filter:drop-shadow(0 22px 26px rgba(0,0,0,.28))}.cat .im img+img{margin-left:-70px;width:min(24vw,200px)}
+.cat .btn{align-self:flex-start;background:#fff;color:var(--ink);position:relative;z-index:1}
+/* themes */
+.themes{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:36px}@media(max-width:980px){.themes{grid-template-columns:repeat(2,1fr)}}
+.th{border-radius:26px;padding:22px;cursor:pointer;border:0;text-align:left;transition:.25s}.th:hover{transform:translateY(-4px)}
+.th img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;margin-bottom:14px;background:#fff}.th b{font:800 19px Sora,system-ui,sans-serif;display:block}.th span{font-size:14px;color:var(--mut);font-weight:600}
+/* perks */
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}@media(max-width:900px){.perks{grid-template-columns:1fr 1fr}}
+.pk{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px}.pk i{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;font:800 21px Sora,system-ui,sans-serif;font-style:normal;color:#fff;margin-bottom:14px}.pk b{font:800 17px Sora,system-ui,sans-serif;display:block;margin-bottom:4px}.pk span{color:var(--mut);font-size:14.5px}
+/* shop */
+.shop{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs{display:inline-flex;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:5px;margin-top:28px}
+.tab{border:0;background:transparent;border-radius:999px;padding:12px 30px;font:800 16px Manrope,system-ui,sans-serif;cursor:pointer}
+.tab.on.b{background:var(--indigo);color:#fff}.tab.on.g{background:var(--coral);color:#fff}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:20px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font:700 14px Manrope,system-ui,sans-serif;cursor:pointer}.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.cnt{margin-left:auto;font-weight:700;color:var(--mut);font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:28px}@media(max-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{position:relative;background:var(--bg);border-radius:26px;overflow:hidden;cursor:pointer;transition:.25s;border:1px solid var(--line);text-align:left;padding:0}
+.card:hover{transform:translateY(-5px);box-shadow:var(--sh)}
+.ph{position:relative;aspect-ratio:480/500;overflow:hidden;background:#F1ECE2}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}.ph img.s{opacity:0}.card:hover .ph img.s{opacity:1}.card:hover .ph img.t{opacity:0}
+.bdg{position:absolute;left:12px;top:12px;z-index:1;border-radius:999px;padding:5px 11px;font:800 10.5px Manrope,system-ui,sans-serif;letter-spacing:.1em;color:#fff}
+.set{position:absolute;right:12px;top:12px;z-index:1;background:#fff;border-radius:999px;padding:5px 11px;font:800 10.5px Manrope,system-ui,sans-serif;letter-spacing:.06em}
+.ci{padding:14px 16px 16px;display:flex;align-items:center;gap:10px}.ci div{flex:1;min-width:0}.ci b{font:800 16px Sora,system-ui,sans-serif;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ci span{font-size:13px;color:var(--mut);font-weight:600}
+.plus{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:50px 0;font-weight:600}
+/* feature */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}@media(max-width:900px){.two{grid-template-columns:1fr;gap:34px}}
+.fpics{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fpics div{border-radius:30px;padding:26px}.fpics img{filter:drop-shadow(0 18px 20px rgba(0,0,0,.18))}
+.list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px}.list li{display:flex;gap:14px}.list i{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 15px Sora,system-ui,sans-serif;font-style:normal}.list b{display:block;font-family:Sora,system-ui,sans-serif}.list span{color:var(--mut);font-size:15.5px}
+.story{background:var(--ink);color:#F6F1E8;text-align:center;position:relative;overflow:hidden}
+.story:before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 10% 10%,rgba(244,97,96,.35),transparent 70%),radial-gradient(500px 300px at 90% 90%,rgba(59,76,201,.5),transparent 70%)}
+.story>*{position:relative}.story h2{max-width:900px;margin:0 auto}.story h2 em{font-style:normal;color:#FFD35C}.hi{font:800 clamp(22px,3vw,34px) Sora,system-ui,sans-serif;color:#7FE3D2;margin-top:26px}.story p{color:#C3CADB;max-width:620px;margin:20px auto 0;font-size:18px}
+.b2b{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}@media(max-width:860px){.b2b{grid-template-columns:1fr}}
+.bc{border-radius:var(--r);padding:30px}.bc b{font:800 21px Sora,system-ui,sans-serif;display:block;margin-bottom:6px}.bc p{margin:0;color:var(--mut);font-size:15.5px}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}th,td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}th{background:var(--t-amber);font:800 12.5px Manrope,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 22px;margin-bottom:10px}summary{font:800 16.5px Sora,system-ui,sans-serif;cursor:pointer;list-style:none}summary:after{content:"+";float:right;font-size:22px;line-height:1}details[open] summary:after{content:"–"}details p{margin:10px 0 0;color:var(--mut)}
+.ctaB{border-radius:44px;background:linear-gradient(120deg,var(--teal),var(--indigo));color:#fff;padding:60px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}.ctaB p{margin:10px 0 0;opacity:.9;max-width:480px}
+footer{background:var(--ink);color:#C3CADB;padding:70px 0 34px;margin-top:92px}.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}@media(max-width:820px){.fg{grid-template-columns:1fr 1fr}}
+footer h4{color:#fff;font-size:15px;letter-spacing:.02em;margin-bottom:14px}footer a{display:block;margin-bottom:8px;font-size:15px}footer a:hover{color:#fff}.fl{width:150px}.cp{border-top:1px solid #2B3450;margin-top:40px;padding-top:22px;font-size:13.5px}
+/* modal + drawer */
+.ov{position:fixed;inset:0;background:rgba(21,28,46,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}.ov.on{display:flex}
+.modal{background:#fff;border-radius:34px;max-width:1040px;width:100%;max-height:94vh;overflow:auto;display:grid;grid-template-columns:1.1fr 1fr;position:relative}@media(max-width:860px){.modal{grid-template-columns:1fr}}
+.mv{background:#F1ECE2;padding:22px}.mb{border-radius:24px;overflow:hidden}.mb img{width:100%}.ths{display:flex;gap:10px;margin-top:12px}.ths button{flex:1;border:2.5px solid transparent;border-radius:16px;overflow:hidden;padding:0;background:#fff;cursor:pointer}.ths button.on{border-color:var(--ink)}
+.mi{padding:38px 36px}.mi h3{font-size:32px;margin:8px 0 8px}.lab{font:800 12px Manrope,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin:22px 0 8px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.op{border:1.5px solid var(--line);background:#fff;border-radius:14px;min-width:56px;height:46px;padding:0 16px;font:800 15px Manrope,system-ui,sans-serif;cursor:pointer}.op.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.x{position:absolute;right:16px;top:14px;border:0;background:#fff;border-radius:50%;width:40px;height:40px;font-size:24px;cursor:pointer;z-index:2;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.note{font-size:13px;color:var(--mut);margin:8px 0 0}.err{color:var(--coral);font-weight:700;font-size:14px;margin-top:10px;min-height:20px}
+.drawer{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:#fff;z-index:60;transform:translateX(100%);transition:.3s;display:flex;flex-direction:column;box-shadow:-24px 0 60px -30px rgba(0,0,0,.45)}.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line);font:800 20px Sora,system-ui,sans-serif}.dh .x{position:static;box-shadow:none;background:var(--bg)}
+.db{flex:1;overflow:auto;padding:10px 24px}.li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.li img{width:70px;border-radius:14px}.li .d{flex:1;font-size:14.5px}.li .d b{font-family:Sora,system-ui,sans-serif;font-size:15.5px}
+.q{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-top:6px}.q button{border:0;background:none;width:30px;height:30px;font-size:17px;cursor:pointer}.q span{min-width:20px;text-align:center;font-weight:800}
+.rm{border:0;background:none;color:var(--mut);cursor:pointer;font-size:13px;text-decoration:underline}
+.df{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:10px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--ink);color:#fff;border-radius:999px;padding:13px 24px;font-weight:800;z-index:70;transition:.3s}.toast.on{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(22px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style></head><body>
-<div class="bar">LAUNCHING SOON · ONLINE ORDERING OPENS WITH OUR FIRST PRODUCTION BATCH · BROWSE AND ENQUIRE</div>
-<nav><a class="logo" href="#top">SKYRO</a><div class="links"><a href="#range">The range</a><a href="#palette">Palette</a><a href="#craft">Craft</a><a href="#sizes">Size guide</a><a href="#returns">Returns</a></div><button class="enq" id="openCart">Enquiry (<span id="cartCount">0</span>)</button></nav>
-<div class="hero" id="top"><div class="t"><div class="eyebrow">THE FIRST COLLECTION · AGES 4 TO 12</div><h1>Quietly printed, beautifully made.</h1><p>Refined printed two-piece sets in a muted, earthy palette. Lightweight premium polyester, designed prints and a SKYRO mark on every chest.</p><div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn" href="#range">View the range</a><a class="btn o" href="#craft">The craft</a></div></div><div class="img"><img src="model_SND.jpg" alt="Sand Paisley polo and shorts set on a model"></div></div>
-<div class="facts"><span>Lightweight premium polyester</span><span>Dye-sublimation print</span><span>Matching two-piece sets</span><span>Sizes 4 · 6 · 8 · 10 · 12</span></div>
-<section id="palette"><div class="head"><div class="eyebrow">THE PALETTE</div><h2>Eight quiet colours</h2><p>Sand, stone, sage and olive; midnight, charcoal and ivory. Colours that sit well together, so every piece in the collection mixes with every other.</p></div><div class="palette"><div class="sw"><i style="background:#D8C8AE"></i><span>Sand</span></div><div class="sw"><i style="background:#CFC7B8"></i><span>Stone</span></div><div class="sw"><i style="background:#9DAA96"></i><span>Sage</span></div><div class="sw"><i style="background:#6F7552"></i><span>Olive</span></div><div class="sw"><i style="background:#D9B3AC"></i><span>Dusty rose</span></div><div class="sw"><i style="background:#1E2638"></i><span>Midnight</span></div><div class="sw"><i style="background:#3A3B3D"></i><span>Charcoal</span></div><div class="sw"><i style="background:#F3EEE3"></i><span>Ivory</span></div></div><div class="cats"><div class="cat"><div class="eyebrow">THE POLO EDIT</div><p>Collared sets with contrast piping and fine tonal prints. The smart end of everyday.</p></div><div class="cat"><div class="eyebrow">THE EVERYDAY EDIT</div><p>Soft crew-neck and scoop-neck co-ords in quiet, tonal prints. Made for long days.</p></div><div class="cat"><div class="eyebrow">THE ACTIVE EDIT</div><p>Technical raglan sets with clean colour-blocking. Built for sport, styled like everything else.</p></div></div></section>
-<section id="range" style="background:#FBF8F2"><div class="head"><div class="eyebrow">THE RANGE</div><h2>Eight sets, one standard</h2><p>Each set is designed as a pair, with the SKYRO wordmark at the chest. Send an enquiry now and we will confirm availability for the first production batch.</p></div><div class="filters" id="filters"></div><div class="grid" id="grid"></div><p class="note">Studio preview images. Final fabric shade and print placement may vary slightly in production.</p></section>
-<section id="craft" class="craft"><div class="head"><div class="eyebrow">THE CRAFT</div><h2>Built to look right, and last</h2><p>Premium finish is in the details. Here is how every set is made.</p></div><div class="cg"><div><h3>Printed into the fabric</h3><p>Water-based dye-sublimation prints go into the polyester itself. No film, no stiff feel on the skin, and colour that holds wash after wash.</p></div><div><h3>Soft, light polyester</h3><p>Premium fine-denier polyester, light on the body, soft to the touch and quick to dry. Elastic waist, flat cord and tag-free neck labels.</p></div><div><h3>Considered construction</h3><p>Clean seams, matched collars and piping, and sets cut as a pair so tone and print match from top to bottom.</p></div><div><h3>Checked before it ships</h3><p>Every design goes through a sample, a fit check and a wash test before bulk production begins.</p></div></div></section>
-<section id="sizes"><div class="head"><div class="eyebrow">SIZE GUIDE</div><h2>Find the right size</h2></div><table><tr><th>Size</th><th>Age</th><th>Height</th><th>Band</th></tr><tr><td>4Y</td><td>3–4 years</td><td>104 cm</td><td>Ages 4–6</td></tr><tr><td>6Y</td><td>5–6 years</td><td>116 cm</td><td>Ages 4–6</td></tr><tr><td>8Y</td><td>7–8 years</td><td>128 cm</td><td>Ages 7–9</td></tr><tr><td>10Y</td><td>9–10 years</td><td>140 cm</td><td>Ages 10–12</td></tr><tr><td>12Y</td><td>11–12 years</td><td>152 cm</td><td>Ages 10–12</td></tr></table><p class="note">Between sizes? Choose by height. Each set is made in the sizes of its age band only.</p></section>
-<section id="returns" style="background:#FBF8F2"><div class="head"><div class="eyebrow">RETURNS AND EXCHANGES</div><h2>Easy, with no stress</h2><p>Kids grow fast and sizes can be tricky. If the set is not right, we will make it right.</p></div><div class="two rt"><div><p><b>7 days to return.</b> Ask for a return or exchange within 7 days of delivery. The set must be unworn, unwashed and have its tags and labels attached.</p><p><b>Free size exchange.</b> Your first size exchange on an order is free, subject to stock. If your size is out, we refund you.</p><p><b>Damaged or wrong item.</b> Email us a photo within 7 days. We replace it or refund you in full, and we pay the return shipping.</p></div><div><p><b>Refunds.</b> After we receive and check the return, your refund goes to the original payment method within 5 to 7 working days.</p><p><b>How to return.</b> Email hello@wearskyro.com with your order number, the set, size and reason. We send you the steps.</p><p><b>Not returnable.</b> Sets that are worn, washed, altered or missing tags, and anything bought on a final-sale offer marked as such.</p></div></div></section>
-<section><div class="head"><div class="eyebrow">CONTACT</div><h2>Questions, or first-drop news</h2><p>Ask about sizes, orders, or bulk and wholesale. Want to hear about the first drop first? Ask to join the launch list.</p></div><a class="btn" href="mailto:hello@wearskyro.com">hello@wearskyro.com</a></section>
-<footer><span>wearskyro.com · hello@wearskyro.com · Kidswear, ages 4 to 12</span><span>© 2026 SKYRO</span></footer>
-<div id="cart" hidden><div class="pn"><header><h3>Your enquiry</h3><button class="enq" id="closeCart">Close</button></header><div id="lines"></div><footer><div style="display:flex;justify-content:space-between;font-size:17px"><span>Estimated total</span><span id="subtotal"></span></div><p style="margin:0;font-size:13px;line-height:1.6;color:var(--mut)">Online ordering opens with our first production batch. Send your list and we will confirm availability, delivery and a payment link. 7-day returns apply.</p><a class="a" id="orderMail" style="background:var(--ink);color:var(--bg)">Send by email</a><a class="a" id="orderWa" style="border:1px solid var(--ink)">Send on WhatsApp</a></footer></div></div>
+<div class="bar">Launching in India · Ages 4 to 12 · Free first size exchange · Order on WhatsApp</div>
+<header><div class="wrap nav"><a class="brand" href="#top"><img src="assets/logo/skyro_mark.svg" alt=""><span>SKYRO</span></a>
+<nav class="links"><a class="b" href="#boys">Boys</a><a class="g" href="#girls">Girls</a><a href="#themes">Collections</a><a href="#shorts">The shorts</a><a href="#story">Our story</a><a href="#help">Help</a></nav>
+<span class="sp"></span><label class="search"><span>⌕</span><input id="q" placeholder="Search designs" aria-label="Search designs"></label>
+<button class="bag" id="openBag">Bag<b id="bc">0</b></button></div>
+<div class="mnav"><a href="#boys">Boys</a><a href="#girls">Girls</a><a href="#themes">Collections</a><a href="#shorts">The shorts</a><a href="#story">Our story</a><a href="#help">Help</a></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hg"><div>
+<div class="pill"><span class="dot"></span>New · 69 original sets for boys and girls</div>
+<h1>Play wear that <span class="c1">runs,</span> <span class="c2">rolls</span> and <span class="c3">flies.</span></h1>
+<p class="l">Bright original prints on soft, quick-dry tees, with matching shorts that have a brief built in. Made in India for kids aged 4 to 12.</p>
+<div class="cta"><a class="btn indigo" href="#boys">Shop Boys</a><a class="btn coral" href="#girls">Shop Girls</a></div>
+<div class="trust"><div><b>69</b>original designs</div><div><b>4–12</b>years, 5 sizes</div><div><b>2-in-1</b>shorts with brief</div></div></div>
+<div class="vid"><video src="assets/hero.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline></video>
+<div class="tag a">Fox Club<small>Set no. 19</small></div><div class="tag b">Butterfly Garden<small>Set no. 20</small></div></div></div></section>
+<div class="mq"><div id="mq"></div></div>
+
+<section id="cats"><div class="wrap"><div class="eyebrow" style="color:var(--coral)">Shop by category</div><h2>Who are you shopping for?</h2>
+<div class="cats"><a class="cat b rv" href="#boys"><div><h3>Boys</h3><p>69 sets. Shorts with a sporty side stripe.</p></div><span class="btn">Shop Boys →</span><div class="im"><img src="assets/cut/P14_round.webp" alt=""><img src="assets/cut/W02_shorts.webp" alt=""></div></a>
+<a class="cat g rv" href="#girls"><div><h3>Girls</h3><p>69 sets. Shorts with a neat bow tie-tape.</p></div><span class="btn">Shop Girls →</span><div class="im"><img src="assets/cut/W04_round.webp" alt=""><img src="assets/cut/P11_shorts.webp" alt=""></div></a></div></div></section>
+
+<section id="themes" style="padding-top:0"><div class="wrap"><div class="eyebrow" style="color:var(--teal)">Collections</div><h2>Pick a world to play in</h2><div class="themes" id="themesG"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap perks">
+<div class="pk rv"><i style="background:var(--coral)">1</i><b>Brief built in</b><span>Every pair of shorts has a soft inner brief.</span></div>
+<div class="pk rv"><i style="background:var(--amber)">2</i><b>Colour that stays</b><span>Prints are dyed into the fabric, not stuck on top.</span></div>
+<div class="pk rv"><i style="background:var(--teal)">3</i><b>Light and quick-dry</b><span>Soft polyester knit, easy to wash.</span></div>
+<div class="pk rv"><i style="background:var(--indigo)">4</i><b>Original art</b><span>Drawn for SKYRO. No borrowed characters.</span></div></div></section>
+
+<section class="shop" id="shop"><div class="wrap"><div class="eyebrow" style="color:var(--indigo)">The store</div><h2 id="shopT">Shop Boys</h2>
+<div><div class="tabs"><button class="tab b" data-s="Boys">Boys</button><button class="tab g" data-s="Girls">Girls</button></div></div>
+<div class="tools" id="tools"></div><div class="grid" id="grid"></div></div></section>
+
+<section id="shorts"><div class="wrap two"><div><div class="eyebrow" style="color:var(--coral)">The shorts</div><h2>No underwear needed. Just run.</h2><p class="lead">A soft mesh brief is stitched inside every pair, so kids can sit, slide and play on the ground in comfort.</p>
+<ul class="list"><li><i style="background:var(--coral)">1</i><p style="margin:0"><b>Attached inner brief</b><span>Breathable mesh liner with flat seams.</span></p></li><li><i style="background:var(--teal)">2</i><p style="margin:0"><b>Soft elastic waist</b><span>Stitched-down cord for looks. No loose strings.</span></p></li><li><i style="background:var(--indigo)">3</i><p style="margin:0"><b>Matches the tee</b><span>Each set is designed as one outfit.</span></p></li></ul></div>
+<div class="fpics"><div style="background:var(--t-teal)"><img src="assets/cut/W04_shorts.webp" alt="Meadow Rise shorts"></div><div style="background:var(--t-indigo);margin-top:40px"><img src="assets/cut/W02_shorts.webp" alt="Deep Blue Reef shorts"></div></div></div></section>
+
+<section class="story" id="story"><div class="wrap"><div class="eyebrow" style="color:#FFD35C">Born in India. Made to fly.</div><h2>Kids don't sit still. <em>Their clothes shouldn't hold them back.</em></h2><div class="hi">खेलो, गिरो, उठो, फिर खेलो!</div><p>Play. Fall. Get up. Play again. SKYRO starts in India and is built as a kids brand for the world.</p></div></section>
+
+<section id="partners"><div class="wrap"><div class="eyebrow" style="color:var(--amber)">Retail and export</div><h2>Stock SKYRO</h2><p class="lead">Stores, marketplaces and overseas buyers: tell us what you need and we will send range and pricing.</p>
+<div class="b2b"><div class="bc" style="background:var(--t-coral)"><b>Retail stores</b><p>Kids boutiques and multi-brand stores in India.</p></div><div class="bc" style="background:var(--t-teal)"><b>Marketplaces</b><p>Online partners and curated kids platforms.</p></div><div class="bc" style="background:var(--t-indigo)"><b>Export</b><p>Private-label and export enquiries are welcome.</p></div></div>
+<div class="cta" style="margin-top:26px"><a class="btn" href="mailto:hello@wearskyro.com?subject=SKYRO%20partnership%20enquiry">Email hello@wearskyro.com</a><a class="btn wa" href="https://wa.me/918073166486?text=Hi%20SKYRO%2C%20I%20would%20like%20to%20discuss%20a%20partnership">WhatsApp us</a></div></div></section>
+
+<section id="help" style="padding-top:0"><div class="wrap two" style="align-items:start"><div><div class="eyebrow" style="color:var(--teal)">Size guide</div><h2>Find the right size</h2>
+<table style="margin-top:26px"><tr><th>Size</th><th>Age</th><th>Height</th></tr><tr><td>4Y</td><td>3–4 years</td><td>104 cm</td></tr><tr><td>6Y</td><td>5–6 years</td><td>116 cm</td></tr><tr><td>8Y</td><td>7–8 years</td><td>128 cm</td></tr><tr><td>10Y</td><td>9–10 years</td><td>140 cm</td></tr><tr><td>12Y</td><td>11–12 years</td><td>152 cm</td></tr></table><p class="note" style="font-size:14.5px">Between sizes? Choose by height.</p></div>
+<div><div class="eyebrow" style="color:var(--indigo)">Good to know</div><h2 style="margin-bottom:26px">Questions</h2>
+<details open><summary>How do I order?</summary><p>Add sets to your bag, then send the order on WhatsApp or email. We reply with price, availability and payment details.</p></details>
+<details><summary>What is in a set?</summary><p>One tee (round neck or V-neck) and one matching pair of shorts with a built-in brief.</p></details>
+<details><summary>Can I return or exchange?</summary><p>Returns within 7 days. The first size exchange is free. A damaged item is replaced or refunded.</p></details>
+<details><summary>Do boys and girls get the same designs?</summary><p>Yes. Every design comes in both. Boys' shorts have a side stripe and girls' shorts have a bow tie-tape.</p></details></div></div></section>
+
+<div class="wrap"><div class="ctaB"><div><h2>Ready to play?</h2><p>Pick the sets you love and send your order in one tap.</p></div><div class="cta"><a class="btn ghost" href="#boys">Shop Boys</a><a class="btn ghost" href="#girls">Shop Girls</a></div></div></div>
+</main>
+<footer><div class="wrap"><div class="fg"><div><img class="fl" src="assets/logo/skyro_logo_reversed.svg" alt="SKYRO"><p style="max-width:260px;font-size:15px">Play wear for kids. Designed in Vellore, India.</p></div>
+<div><h4>Shop</h4><a href="#boys">Boys</a><a href="#girls">Girls</a><a href="#themes">Collections</a></div><div><h4>Help</h4><a href="#help">Size guide</a><a href="#help">Returns</a><a href="#partners">Retail and export</a></div>
+<div><h4>Contact</h4><a href="mailto:hello@wearskyro.com">hello@wearskyro.com</a><a href="https://wa.me/918073166486">WhatsApp +91 80731 66486</a></div></div>
+<div class="cp">© SKYRO · Blue Crystal Enterprises LLP</div></div></footer>
+<div class="ov" id="ov"><div class="modal" id="md"></div></div>
+<aside class="drawer" id="dr"><div class="dh"><span>Your bag</span><button class="x" id="cl" aria-label="Close">&times;</button></div><div class="db" id="db"></div>
+<div class="df"><a class="btn wa" id="wa">Order on WhatsApp</a><a class="btn ghost" id="em">Order by email</a><p class="note" style="margin:0">No payment is taken on this site. We confirm price and availability when you send your order.</p></div></aside>
+<div class="toast" id="toast"></div>
 <script>
-const P=[["SND", "Sand Paisley", "B", "Polo + shorts", "Boys", "polo", "#D8C8AE", "Sand polo with ivory collar piping and a hand-drawn paisley bud print in warm camel. Matching flat-front shorts."], ["NVY", "Midnight Wave", "B", "Polo + shorts", "Boys", "polo", "#1E2638", "Deep midnight navy with a refined seigaiha wave print in soft slate. The smart-casual set for every occasion."], ["OLV", "Olive Leaf", "A", "Polo + shorts", "Boys", "polo", "#6F7552", "Olive textured polo with a scattered leaf print in sage and ivory. Easy, grounded and quietly smart."], ["SGE", "Sage Contour", "A", "Tee + shorts", "Boys", "everyday", "#9DAA96", "Soft sage crew-neck tee with a tonal topographic contour print, paired with matching shorts."], ["IVY", "Ivory Bloom", "A", "Tee + shorts", "Girls", "everyday", "#F0EADC", "Ivory tee and shorts with a gentle blossom print in dusty rose and sage. A natural for gifting and occasions."], ["ROS", "Rose Ditsy", "B", "Top + pleated skort", "Girls", "everyday", "#D9B3AC", "Dusty rose scoop-neck top and pleated skort with a scattered ivory blossom print. Built-in shorts under the skirt."], ["CHR", "Charcoal Strata", "C", "Performance tee + shorts", "Boys", "active", "#3A3B3D", "Charcoal raglan tee with fine sand strata lines and sand side panels. Lightweight and made to move."], ["STN", "Stone Chevron", "C", "Performance tee + shorts", "Girls", "active", "#CFC7B8", "Stone raglan tee with a fine chevron print and deep navy sleeves, matched with navy shorts."]];
-const AGES={A:'4–6',B:'7–9',C:'10–12'},SIZES={A:['4Y','6Y'],B:['8Y'],C:['10Y','12Y']},PRICE={A:1099,B:1199,C:1299};
-const CATS=[['all','All'],['polo','The Polo Edit'],['everyday','The Everyday Edit'],['active','The Active Edit']];
-const fmt=n=>'₹'+Number(n).toLocaleString('en-IN');
-let cat='all',sizes={},cart=[];const $=id=>document.getElementById(id);
-function render(){
- $('filters').innerHTML='';CATS.forEach(f=>{const b=document.createElement('button');b.textContent=f[1];if(cat===f[0])b.className='on';b.onclick=()=>{cat=f[0];render()};$('filters').appendChild(b)});
- const g=$('grid');g.innerHTML='';
- P.filter(p=>cat==='all'||p[5]===cat).forEach(p=>{
-  const sel=sizes[p[0]]||SIZES[p[2]][0];const d=document.createElement('div');d.className='card';
-  d.innerHTML=`<div class="ph"><img src="model_${p[0]}.jpg" alt="${p[1]} ${p[3]} on a model" loading="lazy"></div><div class="m"><h3>${p[1]}</h3><span class="p">${fmt(PRICE[p[2]])}</span></div><div class="s"><i class="dot" style="background:${p[6]}"></i>${p[4]} · ${p[3]} · Ages ${AGES[p[2]]}</div><p class="b">${p[7]}</p><div class="sz"></div><button class="add">Add to enquiry</button>`;
-  SIZES[p[2]].forEach(z=>{const b=document.createElement('button');b.textContent=z;if(sel===z)b.className='on';b.onclick=()=>{sizes[p[0]]=z;render()};d.querySelector('.sz').appendChild(b)});
-  d.querySelector('.add').onclick=()=>{const i=cart.findIndex(x=>x.code===p[0]&&x.size===sel);if(i>=0)cart[i].qty++;else cart.push({code:p[0],size:sel,qty:1});openCart()};
-  g.appendChild(d)});
-}
-const by=c=>P.find(p=>p[0]===c);
-function openCart(){drawCart();$('cart').hidden=false;$('cart').style.display='flex'}
-function closeCart(){$('cart').hidden=true;$('cart').style.display='none'}
-function drawCart(){
- let total=0,count=0,text='';const L=$('lines');L.innerHTML='';
- if(!cart.length)L.innerHTML='<p style="line-height:1.6">Your enquiry is empty. Choose a set and a size to begin.</p>';
- cart.forEach((c,idx)=>{const p=by(c.code),pr=PRICE[p[2]];total+=pr*c.qty;count+=c.qty;text+='- '+p[1]+' ('+c.code+'), size '+c.size+', qty '+c.qty+', '+fmt(pr*c.qty)+'\n';
-  const d=document.createElement('div');d.className='ln';
-  d.innerHTML=`<img src="model_${c.code}.jpg" alt=""><div style="flex:1"><div style="font-family:'Cormorant Garamond',serif;font-size:22px">${p[1]}</div><div style="font-size:13px;color:var(--mut)">Size ${c.size} · ${fmt(pr)}</div><div class="q"><button class="m" aria-label="Fewer">-</button><span style="min-width:20px;text-align:center">${c.qty}</span><button class="pl" aria-label="More">+</button></div></div>`;
-  d.querySelector('.m').onclick=()=>{c.qty--;if(c.qty<=0)cart.splice(idx,1);drawCart()};
-  d.querySelector('.pl').onclick=()=>{c.qty++;drawCart()};L.appendChild(d)});
- $('cartCount').textContent=count;$('subtotal').textContent=fmt(total);
- const body='Hello SKYRO, I would like to enquire about:\n'+text+'Estimated total: '+fmt(total)+'\n\nName:\nCity / PIN code:\nPhone:';
- $('orderMail').href='mailto:hello@wearskyro.com?subject='+encodeURIComponent('SKYRO enquiry')+'&body='+encodeURIComponent(body);
- $('orderWa').href='https://wa.me/918073166486?text='+encodeURIComponent(body);
-}
-$('openCart').onclick=openCart;$('closeCart').onclick=closeCart;$('cart').addEventListener('click',e=>{if(e.target===$('cart'))closeCart()});
-render();drawCart();closeCart();
+const D=[{"c":"L01","n":"Pyramid Power","col":"Shape Lab","s":"Boys","body":"#EADFC8","t":"Maths","no":1},{"c":"L03","n":"Angle Triangles","col":"Shape Lab","s":"Boys","body":"#F4EFE6","t":"Maths","no":2},{"c":"L05","n":"Pi Spiral","col":"Number Play","s":"Girls","body":"#E4EDEB","t":"Maths","no":3},{"c":"L07","n":"Golden Spiral","col":"Number Play","s":"Girls","body":"#F4EFE6","t":"Maths","no":4},{"c":"L08","n":"Mass Energy","col":"Equation Club","s":"Boys","body":"#DDE6EF","t":"Maths","no":5},{"c":"L09","n":"Pythagoras","col":"Equation Club","s":"Boys","body":"#EEE4D0","t":"Maths","no":6},{"c":"L10","n":"Circle Maths","col":"Equation Club","s":"Girls","body":"#F3E0D6","t":"Maths","no":7},{"c":"L11","n":"Atom Orbits","col":"Physics Lab","s":"Boys","body":"#E3EAF2","t":"Science","no":8},{"c":"L13","n":"Projectile Arc","col":"Physics Lab","s":"Boys","body":"#F1E8D4","t":"Science","no":9},{"c":"L14","n":"Field Lines","col":"Physics Lab","s":"Girls","body":"#E6EDE2","t":"Science","no":10},{"c":"L15","n":"Carbon Tile","col":"Element Club","s":"Girls","body":"#D5E3E6","t":"Science","no":11},{"c":"L16","n":"Periodic Tiles","col":"Element Club","s":"Boys","body":"#EFE7D8","t":"Science","no":12},{"c":"L17","n":"Water Molecule","col":"Element Club","s":"Girls","body":"#DCE8F0","t":"Science","no":13},{"c":"L18","n":"Gold Tile","col":"Element Club","s":"Boys","body":"#27344A","t":"Science","no":14},{"c":"L19","n":"Planet Orbits","col":"Space","s":"Boys","body":"#F1EADA","t":"Science","no":15},{"c":"L21","n":"Comet Trails","col":"Space","s":"Boys","body":"#2A3A4F","t":"Science","no":16},{"c":"L22","n":"Snowflake Symmetry","col":"Symmetry & Code","s":"Girls","body":"#CFE0E6","t":"Maths","no":17},{"c":"L24","n":"Graph Paper","col":"Symmetry & Code","s":"Girls","body":"#DDE6D8","t":"Maths","no":18},{"c":"B01","n":"Fox Club","col":"Favourites","s":"Boys","body":"#BFCBB0","t":"Nature","no":19},{"c":"G15","n":"Butterfly Garden","col":"Favourites","s":"Girls","body":"#F2D5C0","t":"Nature","no":20},{"c":"G03","n":"Bloom","col":"Favourites","s":"Girls","body":"#DDD3E6","t":"Nature","no":21},{"c":"M01","n":"Loop Dance","col":"Loops & Curves","s":"Boys","body":"#FFD35C","t":"Maths","no":22},{"c":"M02","n":"Spiro Bloom","col":"Loops & Curves","s":"Girls","body":"#F58A7E","t":"Maths","no":23},{"c":"M03","n":"Golden Seeds","col":"Nature's Code","s":"Girls","body":"#1F3B57","t":"Nature","no":24},{"c":"M04","n":"Fractal Triangles","col":"Fractals","s":"Boys","body":"#F6EFE3","t":"Maths","no":25},{"c":"M06","n":"Glass Mosaic","col":"Pattern Play","s":"Boys","body":"#F6EFE3","t":"Maths","no":26},{"c":"M09","n":"Chaos Wings","col":"Nature's Code","s":"Boys","body":"#12304A","t":"Nature","no":27},{"c":"M11","n":"Ripple Clash","col":"Loops & Curves","s":"Boys","body":"#6FB7F2","t":"Maths","no":28},{"c":"M13","n":"Fractal Bloom","col":"Fractals","s":"Girls","body":"#F5A3C7","t":"Maths","no":29},{"c":"M15","n":"Kaleido Star","col":"Pattern Play","s":"Girls","body":"#FFB38A","t":"Maths","no":30},{"c":"N01","n":"369 Vortex","col":"Spark Lab","s":"Boys","body":"#A78BFA","t":"Science","no":31},{"c":"N02","n":"Spacetime Bend","col":"Big Ideas","s":"Boys","body":"#1C2A5E","t":"Science","no":32},{"c":"N03","n":"Light Clock","col":"Big Ideas","s":"Girls","body":"#FFB347","t":"Science","no":33},{"c":"N04","n":"Coil Storm","col":"Spark Lab","s":"Boys","body":"#1B1F4B","t":"Science","no":34},{"c":"N05","n":"Rotating Field","col":"Spark Lab","s":"Girls","body":"#C9F07A","t":"Science","no":35},{"c":"N06","n":"Euler Circle","col":"Big Ideas","s":"Girls","body":"#FFC4D6","t":"Science","no":36},{"c":"N07","n":"Free Fall","col":"Big Ideas","s":"Boys","body":"#8FD3E8","t":"Science","no":37},{"c":"N08","n":"Light Wave","col":"Big Ideas","s":"Boys","body":"#2B2F6B","t":"Science","no":38},{"c":"N09","n":"Colour Jump","col":"Big Ideas","s":"Girls","body":"#F8B3A0","t":"Science","no":39},{"c":"N10","n":"Taxi Number","col":"Big Ideas","s":"Boys","body":"#14A89C","t":"Science","no":40},{"c":"N11","n":"Two Slits","col":"Big Ideas","s":"Girls","body":"#E8C5F5","t":"Science","no":41},{"c":"P01","n":"Terrazzo Pop","col":"Everyday Pop","s":"Girls","body":"#FFD6D6","t":"Everyday","no":42},{"c":"P02","n":"Memphis Fun","col":"Everyday Pop","s":"Boys","body":"#FFE08A","t":"Everyday","no":43},{"c":"P03","n":"Colour Block","col":"Sport Club","s":"Boys","body":"#FFF4DC","t":"Sport","no":44},{"c":"P04","n":"Brush Waves","col":"Art Class","s":"Girls","body":"#FFD35C","t":"Everyday","no":45},{"c":"P05","n":"Tie-Dye Bullseye","col":"Art Class","s":"Girls","body":"#3D4FCC","t":"Everyday","no":46},{"c":"P06","n":"Retro Sunset","col":"Sunny Days","s":"Boys","body":"#3A2F6B","t":"Everyday","no":47},{"c":"P07","n":"Peak Club","col":"Sport Club","s":"Boys","body":"#E8705F","t":"Sport","no":48},{"c":"P08","n":"Team Seven","col":"Sport Club","s":"Boys","body":"#14A89C","t":"Sport","no":49},{"c":"P09","n":"Rainbow Arches","col":"Sunny Days","s":"Girls","body":"#FFE9D6","t":"Everyday","no":50},{"c":"P10","n":"Wavy Check","col":"Art Class","s":"Girls","body":"#FFF4DC","t":"Everyday","no":51},{"c":"P11","n":"Daisy Groove","col":"Sunny Days","s":"Girls","body":"#6C9BEF","t":"Everyday","no":52},{"c":"P12","n":"Paper Planes","col":"Art Class","s":"Boys","body":"#8FD3E8","t":"Everyday","no":53},{"c":"P13","n":"Ombre Dusk","col":"Sunny Days","s":"Girls","body":"#5B4BD6","t":"Everyday","no":54},{"c":"P14","n":"Rocket Launch","col":"Sport Club","s":"Boys","body":"#FFB347","t":"Sport","no":55},{"c":"P15","n":"Shape Totem","col":"Art Class","s":"Boys","body":"#C9F07A","t":"Everyday","no":56},{"c":"P16","n":"Halftone Pop","col":"Everyday Pop","s":"Girls","body":"#FFE9A8","t":"Everyday","no":57},{"c":"W01","n":"Misty Dawn Peaks","col":"Wild Nature","s":"Boys","body":"#FF9A7E","t":"Nature","no":58},{"c":"W02","n":"Deep Blue Reef","col":"Wild Nature","s":"Boys","body":"#59C8EC","t":"Nature","no":59},{"c":"W03","n":"Rainforest Canopy","col":"Wild Nature","s":"Girls","body":"#15805F","t":"Nature","no":60},{"c":"W04","n":"Meadow Rise","col":"Wild Nature","s":"Girls","body":"#B8E4FF","t":"Nature","no":61},{"c":"W05","n":"Pine Night","col":"Wild Nature","s":"Boys","body":"#2B3FA1","t":"Nature","no":62},{"c":"W06","n":"Maple Shower","col":"Wild Nature","s":"Girls","body":"#FFC98B","t":"Nature","no":63},{"c":"W07","n":"Dune Sunset","col":"Wild Nature","s":"Boys","body":"#E0567F","t":"Nature","no":64},{"c":"W08","n":"Pond Rain","col":"Wild Nature","s":"Girls","body":"#8FB4F5","t":"Nature","no":65},{"c":"W09","n":"Wild Flight","col":"Wild Nature","s":"Boys","body":"#58C7B8","t":"Nature","no":66},{"c":"W10","n":"Mushroom Glow","col":"Wild Nature","s":"Girls","body":"#3A2358","t":"Nature","no":67},{"c":"W11","n":"Aurora Ice","col":"Wild Nature","s":"Boys","body":"#1A2468","t":"Nature","no":68},{"c":"W12","n":"Tide Pool Treasures","col":"Wild Nature","s":"Girls","body":"#4FD6D0","t":"Nature","no":69}],SZ=[4,6,8,10,12],$=i=>document.getElementById(i);
+const TC={Nature:['var(--t-teal)','W04','Forests, reefs and skies'],Science:['var(--t-indigo)','L08','Atoms, planets and big ideas'],Maths:['var(--t-amber)','M04','Shapes, spirals and patterns'],Everyday:['var(--t-coral)','P11','Colour for every day'],Sport:['#E7F3D8','P08','Team looks for game day']};
+const TK={Nature:'var(--teal)',Science:'var(--indigo)',Maths:'var(--amber)',Everyday:'var(--coral)',Sport:'#5E9C2E'};
+let sex='Boys',th='All',q='',cart=[];try{cart=JSON.parse(localStorage.getItem('sk_bag')||'[]')}catch(e){}
+const sk=(d,g)=>g===d.s?'shorts':'shortsalt',n2=n=>String(n).padStart(2,'0');
+$('mq').innerHTML=Array(2).fill(['Original prints','Built-in brief','Quick-dry','Boys and Girls','Ages 4 to 12','Made in India'].map((t,i)=>`<span>${t}</span><i style="color:${['#F46160','#F1A93B','#13A89C','#8FA0FF'][i%4]}">✦</i>`).join('')).join('');
+$('themesG').innerHTML=Object.keys(TC).map(k=>`<button class="th rv" style="background:${TC[k][0]}" data-t="${k}"><img loading="lazy" src="assets/hi/${TC[k][1]}_round.webp" alt=""><b>${k}</b><span>${TC[k][2]} · ${D.filter(d=>d.t===k).length} sets</span></button>`).join('');
+$('themesG').onclick=e=>{const b=e.target.closest('.th');if(b){th=b.dataset.t;draw();$('shop').scrollIntoView()}};
+function draw(){document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.s===sex));$('shopT').textContent='Shop '+sex;
+const L=D.filter(d=>(th==='All'||d.t===th)&&(!q||(d.n+' '+d.col+' '+d.t).toLowerCase().includes(q)));
+$('tools').innerHTML=['All',...Object.keys(TC)].map(k=>`<button class="chip ${th===k?'on':''}" data-t="${k}">${k==='All'?'All collections':k}</button>`).join('')+`<span class="cnt">${L.length} sets</span>`;
+$('grid').innerHTML=L.length?L.map(d=>`<button class="card" data-c="${d.c}"><span class="bdg" style="background:${TK[d.t]}">${d.t.toUpperCase()}</span><span class="set">TEE + SHORTS</span><div class="ph"><img class="t" loading="lazy" src="assets/hi/${d.c}_round.webp" alt="${d.n} tee"><img class="s" loading="lazy" src="assets/hi/${d.c}_${sk(d,sex)}.webp" alt="${d.n} shorts"></div><div class="ci"><div><b>${d.n}</b><span>No. ${n2(d.no)} · ${sex} · 4–12Y</span></div><span class="plus" aria-hidden="true">+</span></div></button>`).join(''):'<div class="empty">No designs match. Try another collection or search.</div>'}
+$('tools').onclick=e=>{const b=e.target.closest('.chip');if(b){th=b.dataset.t;draw()}};
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{sex=t.dataset.s;history.replaceState(null,'','#'+sex.toLowerCase());draw()});
+$('q').oninput=e=>{q=e.target.value.trim().toLowerCase();draw();if(q)$('shop').scrollIntoView()};
+function route(){const h=location.hash;if(h==='#boys'||h==='#girls'){sex=h==='#boys'?'Boys':'Girls';th='All';draw();$('shop').scrollIntoView()}}
+addEventListener('hashchange',route);
+$('grid').onclick=e=>{const b=e.target.closest('.card');if(b)openM(b.dataset.c)};
+let cur,view,size,gen,neck;
+function openM(c){cur=D.find(d=>d.c===c);view='round';neck='round';size=null;gen=sex;$('ov').classList.add('on');paint()}
+function paint(e){const d=cur,f=k=>k==='shorts'?sk(d,gen):k;
+$('md').innerHTML=`<button class="x" id="mx" aria-label="Close">&times;</button><div class="mv"><div class="mb"><img src="assets/hi/${d.c}_${f(view)}.webp" alt="${d.n}"></div><div class="ths">${[['round','Round neck'],['v','V-neck'],['shorts','Shorts']].map(([k,l])=>`<button class="${view===k?'on':''}" data-v="${k}" title="${l}"><img src="assets/hi/${d.c}_${f(k)}.webp" alt="${l}"></button>`).join('')}</div></div>
+<div class="mi"><div class="eyebrow" style="color:${TK[d.t]}">${d.t} · ${d.col}</div><h3>${d.n}</h3><p style="color:var(--mut);margin:0">Set no. ${n2(d.no)}. Soft polyester tee with matching shorts that have a built-in brief.</p>
+<div class="lab">For</div><div class="row">${['Boys','Girls'].map(k=>`<button class="op ${gen===k?'on':''}" data-g="${k}">${k}</button>`).join('')}</div>
+<div class="lab">Neck</div><div class="row">${[['round','Round neck'],['v','V-neck']].map(([k,l])=>`<button class="op ${neck===k?'on':''}" data-n="${k}">${l}</button>`).join('')}</div>
+<div class="lab">Size</div><div class="row">${SZ.map(s=>`<button class="op ${size===s?'on':''}" data-s="${s}">${s}Y</button>`).join('')}</div>
+<div class="err">${e||''}</div><button class="btn" id="add" style="width:100%">Add set to bag</button>
+<p class="note">Price is confirmed when you send your order. Preview image; final shade may vary slightly.</p></div>`;
+const M=$('md');M.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{gen=b.dataset.g;paint()});M.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;if(view!=='shorts')neck=view;paint()});
+M.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{neck=view=b.dataset.n;paint()});M.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{size=+b.dataset.s;paint()});
+$('mx').onclick=()=>$('ov').classList.remove('on');
+$('add').onclick=()=>{if(!size)return paint('Please choose a size.');const k=[cur.c,gen,neck,size].join('|');const x=cart.find(i=>i.k===k);x?x.q++:cart.push({k,c:cur.c,n:cur.n,no:cur.no,g:gen,neck:neck==='v'?'V-neck':'Round neck',s:size,q:1});save();$('ov').classList.remove('on');toast(cur.n+' added to bag')}}
+$('ov').onclick=e=>{if(e.target===$('ov'))$('ov').classList.remove('on')};
+addEventListener('keydown',e=>{if(e.key==='Escape'){$('ov').classList.remove('on');$('dr').classList.remove('on')}});
+function toast(t){const o=$('toast');o.textContent=t;o.classList.add('on');setTimeout(()=>o.classList.remove('on'),1900)}
+function save(){try{localStorage.setItem('sk_bag',JSON.stringify(cart))}catch(e){}$('bc').textContent=cart.reduce((a,x)=>a+x.q,0);
+$('db').innerHTML=cart.length?cart.map((x,i)=>`<div class="li"><img src="assets/hi/${x.c}_round.webp" alt=""><div class="d"><b>${x.n}</b><br>${x.g} · ${x.neck} · ${x.s}Y<br><span class="q"><button data-d="${i}" aria-label="Less">−</button><span>${x.q}</span><button data-u="${i}" aria-label="More">+</button></span></div><button class="rm" data-r="${i}">Remove</button></div>`).join(''):'<p style="color:var(--mut);padding:30px 0;text-align:center">Your bag is empty.<br>Open any design and add a set.</p>';
+const body='Hi SKYRO, I would like to order:\n'+cart.map(x=>`${x.q} x ${x.n} (No. ${n2(x.no)}), ${x.g}, ${x.neck}, size ${x.s}Y`).join('\n')+'\n\nPlease confirm price and availability.';
+$('wa').href='https://wa.me/918073166486?text='+encodeURIComponent(body);$('em').href='mailto:hello@wearskyro.com?subject='+encodeURIComponent('SKYRO order')+'&body='+encodeURIComponent(body)}
+$('db').onclick=e=>{const t=e.target,d=t.dataset;if(d.u!=null)cart[+d.u].q++;else if(d.d!=null){if(--cart[+d.d].q<1)cart.splice(+d.d,1)}else if(d.r!=null)cart.splice(+d.r,1);else return;save()};
+$('openBag').onclick=()=>$('dr').classList.add('on');$('cl').onclick=()=>$('dr').classList.remove('on');
+draw();save();route();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script></body></html>
