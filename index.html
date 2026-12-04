@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SKYRO | Premium printed play wear for kids, ages 4 to 12</title>
 <meta name="description" content="SKYRO kids play wear from India. All-over printed polyester tees with matching shorts that have a built-in brief. Boys and girls, ages 4 to 12.">
-<meta property="og:title" content="SKYRO | Premium printed play wear for kids"><meta property="og:description" content="Prints that wrap the whole garment. Matching shorts with a built-in brief. Boys and girls, ages 4 to 12."><meta property="og:image" content="https://wearskyro.com/assets/og.png">
+<meta property="og:title" content="SKYRO | Premium printed play wear for kids"><meta property="og:description" content="Prints that wrap the whole garment. Matching shorts with a built-in brief. Boys and girls, ages 4 to 12."><meta property="og:type" content="website"><meta property="og:site_name" content="SKYRO"><meta property="og:url" content="https://wearskyro.com/"><meta property="og:image" content="https://wearskyro.com/assets/share.jpg"><meta property="og:image:secure_url" content="https://wearskyro.com/assets/share.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="SKYRO kids in printed play wear sets"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://wearskyro.com/assets/share.jpg">
 <meta name="theme-color" content="#07090F"><link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -229,7 +229,7 @@ $('wa').href='https://wa.me/918073166486?text='+encodeURIComponent(body);$('em')
 $('db').onclick=e=>{const t=e.target,d=t.dataset;if(d.u!=null)cart[+d.u].q++;else if(d.d!=null){if(--cart[+d.d].q<1)cart.splice(+d.d,1)}else if(d.r!=null)cart.splice(+d.r,1);else return;save()};
 $('openBag').onclick=()=>$('dr').classList.add('on');$('cl').onclick=()=>$('dr').classList.remove('on');
 
-const HF=[['tiger','#3FA34D'],['scuba','#21B8D6'],['dragon','#FF5A36'],['meteor','#8A5CFF'],['reef','#2BD4C0'],['stardust','#C86BFF'],['peacock','#1FB5A6'],['leopard','#B04CFF'],['humming','#FF4F8B'],['sakura','#D9508C'],['flamingo','#FF7A4D'],['firefly','#3FD08A']].filter(([c])=>D.some(d=>d.c===c));
+const HF=[['scuba','#21B8D6'],['dragon','#FF5A36'],['meteor','#8A5CFF'],['reef','#2BD4C0'],['stardust','#C86BFF'],['peacock','#1FB5A6'],['leopard','#B04CFF'],['humming','#FF4F8B'],['sakura','#D9508C'],['flamingo','#FF7A4D'],['firefly','#3FD08A'],['tiger','#3FA34D']].filter(([c])=>D.some(d=>d.c===c));
 let hi=0,ht;$('frame').innerHTML=HF.map(([c],i)=>`<img src="assets/p/${c}.webp" alt="" ${i?'loading="lazy"':''}>`).join('');
 $('thumbs').innerHTML=HF.map(([c],i)=>`<button data-i="${i}" aria-label="${D.find(d=>d.c===c).n}"><img src="assets/p/${c}_s.webp" alt=""></button>`).join('');
 function hshow(i){hi=(i+HF.length)%HF.length;const [c,col]=HF[hi],d=D.find(x=>x.c===c);[...$('frame').children].forEach((im,k)=>im.classList.toggle('on',k===hi));[...$('thumbs').children].forEach((b,k)=>b.classList.toggle('on',k===hi));
