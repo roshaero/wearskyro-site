@@ -120,16 +120,14 @@ footer h4{color:#fff;font-size:15px;letter-spacing:.02em;margin-bottom:14px}foot
 
 .hpics{position:relative;display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:end}
 .hpics img{width:100%;object-fit:cover;border-radius:34px;box-shadow:var(--sh)}
-.hpics .i1{aspect-ratio:4/5}.hpics .i2{aspect-ratio:3/4;margin-bottom:40px}
+.hpics .i1{aspect-ratio:4/5}.hpics .i2{aspect-ratio:3/4}.hpics .sec{margin-bottom:40px}.hpics a{display:block}.cap{display:block;margin-top:12px;font:800 15px Sora,system-ui,sans-serif;padding-left:6px}.cap em{font-style:normal;font-weight:600;color:var(--mut);font-size:13.5px;margin-left:6px}
 .hpics .tag.a{left:-14px;top:24px}.hpics .tag.b{right:-10px;bottom:10px}
-.cat .ph2{position:absolute;inset:0;z-index:0}.cat .ph2 img{width:100%;height:100%;object-fit:cover}
-.cat .ph2:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,30,.55),rgba(10,14,30,.05) 55%,rgba(10,14,30,.5))}
-.cat>div,.cat>.btn{position:relative;z-index:1}
+.cat{padding:0!important;min-height:0!important;justify-content:flex-start!important}.ctop{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:34px 36px 28px}.ctop .btn{flex:0 0 auto}.cat h3{font-size:clamp(40px,5vw,64px)!important}.cat .ph2 img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 35%}
 .themes{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){.themes{grid-template-columns:1fr}}
 .th img{aspect-ratio:16/11}
 .look{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}@media(max-width:900px){.look{grid-template-columns:1fr 1fr}}
 .look figure{margin:0;position:relative;border-radius:26px;overflow:hidden;cursor:pointer}.look img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:.5s}.look figure:hover img{transform:scale(1.04)}
-.look figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:999px;padding:7px 14px;font:800 13px Manrope,system-ui,sans-serif}
+.look figure{overflow:visible}.look img{border-radius:26px}.look figcaption{padding:10px 6px 0;font:800 15px Sora,system-ui,sans-serif}
 @media(max-width:720px){.ci .plus{display:none}.ci{padding:10px 12px 12px}.ci b{font-size:14px}.ci span{font-size:12px}.bdg{font-size:9px;padding:4px 8px;left:8px;top:8px}}
 .mb img{aspect-ratio:16/10;object-fit:cover}.ths button img{aspect-ratio:16/10;object-fit:cover}
 </style></head><body>
@@ -146,13 +144,12 @@ footer h4{color:#fff;font-size:15px;letter-spacing:.02em;margin-bottom:14px}foot
 <p class="l">Tigers on the front, their tails on the back. Coral reefs that run over every seam. Premium polyester sets with matching shorts and a built-in brief, made in India for kids aged 4 to 12.</p>
 <div class="cta"><a class="btn indigo" href="#boys">Shop Boys</a><a class="btn coral" href="#girls">Shop Girls</a></div>
 <div class="trust"><div><b>25</b>original sets</div><div><b>360°</b>front and back prints</div><div><b>2-in-1</b>shorts with brief</div></div></div>
-<div class="hpics"><img class="i1" src="assets/life/tiger.webp" alt="Boy in the Jungle Tiger set"><img class="i2" src="assets/life/reef.webp" alt="Girl in the Coral Reef set">
-<div class="tag a">Jungle Tiger<small>Boys · Wild Wraparound</small></div><div class="tag b">Coral Reef<small>Girls · Wild Wraparound</small></div></div></div></section>
+<div class="hpics"><a href="#" data-open="tiger"><img class="i1" src="assets/life/tiger.webp" alt="Boy in the Jungle Tiger set"><span class="cap">Jungle Tiger <em>Boys</em></span></a><a href="#" data-open="reef" class="sec"><img class="i2" src="assets/life/reef.webp" alt="Girl in the Coral Reef set"><span class="cap">Coral Reef <em>Girls</em></span></a></div></div></section>
 <div class="mq"><div id="mq"></div></div>
 
 <section id="cats"><div class="wrap"><div class="eyebrow" style="color:var(--coral)">Shop by category</div><h2>Who are you shopping for?</h2>
-<div class="cats"><a class="cat b rv" href="#boys"><div class="ph2"><img src="assets/life/dragon.webp" alt="" loading="lazy"></div><div><h3>Boys</h3><p id="nB"></p></div><span class="btn">Shop Boys →</span></a>
-<a class="cat g rv" href="#girls"><div class="ph2"><img src="assets/life/humming.webp" alt="" loading="lazy"></div><div><h3>Girls</h3><p id="nG"></p></div><span class="btn">Shop Girls →</span></a></div></div></section>
+<div class="cats"><a class="cat b rv" href="#boys"><div class="ctop"><div><h3>Boys</h3><p id="nB"></p></div><span class="btn">Shop Boys →</span></div><div class="ph2"><img src="assets/life/dragon.webp" alt="Boy in the Fire and Ice Dragon set" loading="lazy"></div></a>
+<a class="cat g rv" href="#girls"><div class="ctop"><div><h3>Girls</h3><p id="nG"></p></div><span class="btn">Shop Girls →</span></div><div class="ph2"><img src="assets/life/humming.webp" alt="Girl in the Hummingbird Garden set" loading="lazy"></div></a></div></div></section>
 
 <section id="themes" style="padding-top:0"><div class="wrap"><div class="eyebrow" style="color:var(--teal)">Collections</div><h2>Three worlds. No two sets alike.</h2><div class="themes" id="themesG"></div></div></section>
 
@@ -239,5 +236,6 @@ $('wa').href='https://wa.me/918073166486?text='+encodeURIComponent(body);$('em')
 $('db').onclick=e=>{const t=e.target,d=t.dataset;if(d.u!=null)cart[+d.u].q++;else if(d.d!=null){if(--cart[+d.d].q<1)cart.splice(+d.d,1)}else if(d.r!=null)cart.splice(+d.r,1);else return;save()};
 $('openBag').onclick=()=>$('dr').classList.add('on');$('cl').onclick=()=>$('dr').classList.remove('on');
 draw();save();route();
+document.querySelectorAll('[data-open]').forEach(a=>a.onclick=e=>{e.preventDefault();openM(a.dataset.open,'life')});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script></body></html>
